@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/order",
+      "destination": "https://sodapeak.com/spk-aff-buy-dtc/?aff_id=143346&subid=sodapeak-orgVCLA",
+      "statusCode": 302
+    },
+    {
+      "source": "/order/",
+      "destination": "https://sodapeak.com/spk-aff-buy-dtc/?aff_id=143346&subid=sodapeak-orgVCLA",
+      "statusCode": 302
+    }
+  ]
+}
